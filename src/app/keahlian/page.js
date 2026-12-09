@@ -20,7 +20,7 @@ export default function keahlian(){
                   ))}
                 </div>
                 <div className="mt-8">
-                    <Link className="text-lg font-semibold mt-6 text-black border border-red-300 dark:border-red-600 dark:border-red-600 bg-red-600"
+                    <Link
                     href="/"
                     >
                         ← Kembali ke beranda
