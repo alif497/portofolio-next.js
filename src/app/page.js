@@ -53,7 +53,7 @@ export default async function Home() {
 
         <h2 className="mt-6 mb-4 text-2x1 font-bold text-utama">Keahlihan</h2>
         <div className="grid gap-4 md:grid-cols-3">
-          {skills.map ((skill) =>(
+          {skills.map((skill) =>(
             <SkillCard key={skill.nama} nama={skill.nama}
             level={skill.level} />
           ))}

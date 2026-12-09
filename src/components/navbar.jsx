@@ -7,6 +7,7 @@ const menu = [
     {href: "/", label:"Beranda"},
     {href:"/tentang",label:"tentang"},
     {href:"/proyek", label:"Proyek"},
+    {href:"/buku-tamu", label:"Buku Tamu"},
     {href:"/keahlian",label:"keahlian"},
     {href:"/kontak", label:"kontak"},
 ];
