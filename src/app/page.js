@@ -37,7 +37,7 @@ export default async function Home() {
       tagline="Siswa kelas X di kelas industri UBIG,Calon Junior Web developer"
       />
       <section className="gap-4">
-      <div className="mt-3">
+      <div className="mt-6">
         <Link className="text-white rounded-xl px-1 py-2 border border-gray-300 bg-blue-600 font-bold gap-6"
         href="/tentang"
         >        
