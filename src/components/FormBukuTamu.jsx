@@ -8,15 +8,17 @@ import { Textarea } from "./ui/textarea";
 import Tombolkirim from "./TombolKirim";
 import { toast } from "sonner";
 
+
+
 export default function FormBukuTamu () {
-    async function kirimDanBeritahu(stateSebelum,formData) {
+    async function kirimDanBeritahu(stateSebelum,formData){
         const hasil = await KirimPesan(stateSebelum,formData);
-        if (hasil.berhasil) {
+        if(hasil.berhasil) {
             toast.success(hasil.berhasil);
         }
         return hasil;
     }
-    const [state, formAction] = useActionState(KirimPesan,{});
+    const [state,formAction] = useActionState (kirimDanBeritahu,{});
 
 
     return (

@@ -25,6 +25,7 @@ export const proyek = [
             "membuat icon keahlian kompetensi di bawah text paragraf",
         ],
     },
+    
     {
         slug:"modul-3",
         judul:"Modul-3",
